@@ -4,6 +4,8 @@
 
 ## 📦 DOWNLOAD & INSTALLATION
 
+- **Download For PC or Desktop:**  [MWSERP.ZIP]([https://github.com/Ricksark/MWSERP/releases/download/Exe/mwserp.exe](https://drive.google.com/uc?export=download&id=1qqXweyEI3j64C2HvQ-u7UnTlJieuTz9z))
+  
 - **Download For PC or Desktop:**  [MWSERP.EXE](https://github.com/Ricksark/MWSERP/releases/download/Exe/mwserp.exe)
 
 - **Download For Android:** [MWSERP.APK](https://github.com/Ricksark/MWSERP/releases/download/apk/mwserp.apk) 
